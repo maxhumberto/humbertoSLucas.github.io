@@ -3,233 +3,214 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Humberto da Silva Lucas | Portfólio</title>
-  <meta name="description" content="Portfólio de Humberto da Silva Lucas, desenvolvedor web e tecnologia, habilidades e conhecimentos.">
+  <meta name="description" content="Portfólio de Humberto da Silva Lucas: Ciência da Computação, Cloud Computing, DevOps, Dados e Inteligência Artificial.">
+  <meta name="theme-color" content="#10131a">
+  <title>Humberto da Silva Lucas | Cloud, Dados e IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
 </head>
 <body>
-  <!-- HEADER FIXO -->
   <header class="header">
-    <nav class="header__nav">
-      <ul class="menu menu--principal">
-         <li><a href="#home" class="menu__link active"><i class="bi bi-house-door"></i> Início</a></li>
-      <li><a href="#sobre" class="menu__link"><i class="bi bi-person"></i> Sobre</a></li>
-      <li><a href="#formacao" class="menu__link"><i class="bi bi-mortarboard"></i> Formação</a></li>
-      <li><a href="#experiencia" class="menu__link"><i class="bi bi-briefcase"></i> Experiência</a></li>
-      <li><a href="#skills" class="menu__link"><i class="bi bi-lightning"></i> Skills</a></li>
-      <li><a href="#projetos" class="menu__link"><i class="bi bi-window-stack"></i> Projetos</a></li>
-      <li><a href="#cursos" class="menu__link"><i class="bi bi-journal-code"></i> Cursos</a></li>
-      <li><a href="#contato" class="menu__link"><i class="bi bi-envelope"></i> Contato</a></li>
-    </ul>
-      </ul>
+    <a class="brand" href="#home" aria-label="Voltar ao início">HSL<span>.</span></a>
+    <nav class="header__nav" aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#formacao">Formação</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#skills">Conhecimentos</a>
+      <a href="#contato">Contato</a>
     </nav>
-    <div class="header__toggle">
-      <i id="toggleTheme" class="bi bi-sun"></i>
-    </div>
+    <button class="theme-toggle" id="toggleTheme" type="button" aria-label="Alternar tema">
+      <i class="bi bi-sun" aria-hidden="true"></i>
+    </button>
   </header>
 
-  <!-- HOME -->
-  <main id="home" class="home">
-    <div class="home__profile">
-      <img src="assets/images/perfil.jpeg" alt="Foto de Humberto" class="profile__photo">
-      <h1>Humberto da Silva Lucas</h1>
-      <p>Cientista da Computação | Programador | Cloud Computing | Desenvolvedor Front-end | Back-end | Analista | Data Science | Suporte.</p>
-    </div>
+  <main id="home">
+    <section class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">PORTFÓLIO PROFISSIONAL</p>
+        <h1>Humberto da Silva Lucas</h1>
+        <p class="hero__role">Cientista da Computação <span>|</span> Cloud Computing <span>|</span> Dados & IA</p>
+        <p class="hero__summary">Profissional de tecnologia com formação em Ciência da Computação e pós-graduações em Cloud Computing e Inteligência Artificial e Ciência de Dados. Interesse em desenvolver soluções, explorar tecnologias em nuvem e transformar dados em informação útil.</p>
+        <div class="hero__tags">
+          <span>Google Cloud Certified</span>
+          <span>Cloud & DevOps</span>
+          <span>Data & AI</span>
+        </div>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#projetos">Ver projetos <i class="bi bi-arrow-down-right"></i></a>
+          <a class="button button--secondary" href="assets/curriculo20254.pdf" target="_blank" rel="noopener noreferrer">Ver currículo <i class="bi bi-file-earmark-pdf"></i></a>
+        </div>
+      </div>
+      <div class="hero__photo-wrap">
+        <img src="assets/images/perfil.jpeg" alt="Foto de Humberto da Silva Lucas" class="profile__photo">
+        <div class="photo-caption"><span class="status-dot"></span> Tecnologia, aprendizado e soluções</div>
+      </div>
+      <a class="scroll-cue" href="#sobre" aria-label="Rolar para a seção Sobre"><i class="bi bi-chevron-down"></i></a>
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">QUEM SOU</p>
+        <h2>Sobre mim</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>Sou formado em <strong>Ciência da Computação</strong> e concluí pós-graduações em <strong>Cloud Computing Corporativo</strong> e <strong>Inteligência Artificial e Ciência de Dados</strong>. Tenho interesse em arquitetura e serviços de nuvem, automação, desenvolvimento de software, análise de dados e aplicações de inteligência artificial.</p>
+          <p>Minha trajetória profissional também inclui experiência em rotinas administrativas, análise de processos, atendimento e apoio operacional. Essa vivência contribuiu para desenvolver organização, atenção aos detalhes e visão de processos — competências que levo para os desafios de tecnologia.</p>
+          <p>Utilizo este portfólio para reunir projetos, estudos e experiências práticas, mostrando minha evolução técnica de forma transparente.</p>
+        </div>
+        <aside class="focus-card">
+          <h3>Áreas de interesse</h3>
+          <ul>
+            <li><i class="bi bi-cloud"></i> Cloud Computing & DevOps</li>
+            <li><i class="bi bi-database"></i> Dados & Analytics</li>
+            <li><i class="bi bi-robot"></i> Inteligência Artificial</li>
+            <li><i class="bi bi-code-slash"></i> Desenvolvimento de Software</li>
+            <li><i class="bi bi-diagram-3"></i> Processos & Automação</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="formacao" class="section section--alt">
+      <div class="section-heading">
+        <p class="eyebrow">FORMAÇÃO ACADÊMICA</p>
+        <h2>Educação</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <span class="timeline-date">2024 – 2025</span>
+          <div><h3>Pós-graduação em Inteligência Artificial e Ciência de Dados</h3><p>Universidade São Judas Tadeu · Especialização concluída</p></div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-date">2024 – 2025</span>
+          <div><h3>Pós-graduação em Cloud Computing Corporativo</h3><p>Universidade São Judas Tadeu · Especialização concluída</p></div>
+        </article>
+        <article class="timeline-item">
+          <span class="timeline-date">2019 – 2023</span>
+          <div><h3>Bacharelado em Ciência da Computação</h3><p>Universidade São Judas Tadeu · Graduação concluída</p></div>
+        </article>
+      </div>
+      <div class="certification-note"><i class="bi bi-award"></i><span><strong>Certificação:</strong> Google Cloud Certified</span></div>
+    </section>
+
+    <section id="experiencia" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">TRAJETÓRIA PROFISSIONAL</p>
+        <h2>Experiência</h2>
+      </div>
+      <div class="experience-grid">
+        <article class="experience-card">
+          <p class="experience-period">Experiência autônoma</p>
+          <h3>Instrutor de Informática</h3>
+          <p class="experience-company">Aulas particulares</p>
+          <p>Aulas individuais de Microsoft Office e introdução ao Power BI, incluindo noções de criação de dashboards e conteúdos adaptados às necessidades dos alunos.</p>
+        </article>
+        <article class="experience-card">
+          <p class="experience-period">2014 – 2018</p>
+          <h3>Auxiliar Administrativo</h3>
+          <p class="experience-company">Terra Mar Decorações · Autônomo</p>
+          <p>Controle de estoque, faturamento e atendimento ao cliente. Criação de planilhas e scripts em Excel para apoiar tarefas administrativas e participação na implantação de sistema de ponto eletrônico.</p>
+        </article>
+        <article class="experience-card">
+          <p class="experience-period">2006 – 2013</p>
+          <h3>Analista Administrativo Jr.</h3>
+          <p class="experience-company">Itaú Unibanco</p>
+          <p>Atuação em processos de conta corrente, cartões e veículos, elaboração de documentos para demandas CIP, Procon e judiciais, além de apoio a áreas internas. Participação em iniciativas de melhoria de processos e ideias de automação.</p>
+        </article>
+        <article class="experience-card">
+          <p class="experience-period">2004 – 2006</p>
+          <h3>Técnico em Suporte Jurídico</h3>
+          <p class="experience-company">Orbitall</p>
+          <p>Triagem e acompanhamento de reclamações de Procon e judiciais, abertura de processos, ajustes de contas, cancelamento de cartões e elaboração de respostas CIP.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projetos" class="section section--alt">
+      <div class="section-heading">
+        <p class="eyebrow">APRENDIZADO NA PRÁTICA</p>
+        <h2>Projetos em destaque</h2>
+        <p class="section-intro">Uma seleção de projetos e demonstrações. Os links levam aos respectivos vídeos, repositórios ou aplicações.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <a class="project-media" href="https://www.youtube.com/watch?v=4CgRci3Vx-Q" target="_blank" rel="noopener noreferrer"><img src="./3.png" alt="Demonstração do projeto de análise de pele"></a>
+          <div class="project-body"><span class="project-type">INTELIGÊNCIA ARTIFICIAL</span><h3>IA de Análise de Pele</h3><p>Projeto em Python com proposta de analisar características da pele e apresentar recomendações de cuidados. Demonstração em vídeo.</p><a class="text-link" href="https://www.youtube.com/watch?v=4CgRci3Vx-Q" target="_blank" rel="noopener noreferrer">Assistir demonstração <i class="bi bi-arrow-up-right"></i></a></div>
+        </article>
+        <article class="project-card">
+          <a class="project-media" href="https://www.youtube.com/watch?v=eM4dbQFBuko" target="_blank" rel="noopener noreferrer"><img src="./Captura de tela 2025-09-04 214058.png" alt="Demonstração do Python Book com IA"></a>
+          <div class="project-body"><span class="project-type">PYTHON & IA</span><h3>Python Book – IA</h3><p>Projeto demonstrativo de uma ferramenta com recursos de inteligência artificial desenvolvida em Python.</p><a class="text-link" href="https://www.youtube.com/watch?v=eM4dbQFBuko" target="_blank" rel="noopener noreferrer">Assistir demonstração <i class="bi bi-arrow-up-right"></i></a></div>
+        </article>
+        <article class="project-card">
+          <a class="project-media" href="https://www.youtube.com/watch?v=2dIvs0OQjyM" target="_blank" rel="noopener noreferrer"><img src="./2.png" alt="Demonstração do podcast produzido com IA"></a>
+          <div class="project-body"><span class="project-type">IA GENERATIVA</span><h3>Podcast com IA</h3><p>Experimento de criação de conteúdo em formato de podcast utilizando ferramentas de inteligência artificial.</p><a class="text-link" href="https://www.youtube.com/watch?v=2dIvs0OQjyM" target="_blank" rel="noopener noreferrer">Assistir demonstração <i class="bi bi-arrow-up-right"></i></a></div>
+        </article>
+      </div>
+      <div class="more-projects">
+        <h3>Outros projetos e laboratórios</h3>
+        <div class="project-links">
+          <a href="https://github.com/maxhumberto/cvisionIA" target="_blank" rel="noopener noreferrer">Visão computacional com Azure ML <i class="bi bi-arrow-up-right"></i></a>
+          <a href="https://github.com/maxhumberto/azurelanguage" target="_blank" rel="noopener noreferrer">Análise de fala e linguagem – Azure <i class="bi bi-arrow-up-right"></i></a>
+          <a href="https://github.com/maxhumberto/sagemakecavan" target="_blank" rel="noopener noreferrer">SageMaker Canvas – análise de dados <i class="bi bi-arrow-up-right"></i></a>
+          <a href="https://github.com/maxhumberto/CopilotoMicrosoftCopilotStudio" target="_blank" rel="noopener noreferrer">Copiloto com Microsoft Copilot Studio <i class="bi bi-arrow-up-right"></i></a>
+          <a href="https://github.com/maxhumberto/maquinarefri" target="_blank" rel="noopener noreferrer">Máquina de refrigerante – Python <i class="bi bi-arrow-up-right"></i></a>
+          <a href="https://github.com/maxhumberto/painelvoo" target="_blank" rel="noopener noreferrer">Painel de voo – Java <i class="bi bi-arrow-up-right"></i></a>
+          <a href="https://github.com/maxhumberto/indentificarbandeira" target="_blank" rel="noopener noreferrer">Identificador de bandeira de cartão <i class="bi bi-arrow-up-right"></i></a>
+          <a href="https://github.com/maxhumberto/simulacao_Phishing" target="_blank" rel="noopener noreferrer">Simulação educacional de phishing <i class="bi bi-arrow-up-right"></i></a>
+          <a href="https://github.com/maxhumberto/package-template" target="_blank" rel="noopener noreferrer">Package template – processamento de imagens <i class="bi bi-arrow-up-right"></i></a>
+          <a href="https://github.com/maxhumberto/revisdioUdemyProjetos/blob/main/desafioDioSistemaBancario.py" target="_blank" rel="noopener noreferrer">Sistema bancário – Python <i class="bi bi-arrow-up-right"></i></a>
+        </div>
+        <a class="button button--secondary github-button" href="https://github.com/maxhumberto" target="_blank" rel="noopener noreferrer">Ver mais no GitHub <i class="bi bi-github"></i></a>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">FERRAMENTAS E TECNOLOGIAS</p>
+        <h2>Conhecimentos</h2>
+        <p class="section-intro">Tecnologias estudadas e utilizadas em atividades, cursos e projetos. O nível de experiência varia conforme a ferramenta.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><i class="bi bi-cloud"></i><h3>Cloud & DevOps</h3><p>AWS, Microsoft Azure, Google Cloud, Oracle Cloud, Docker, Terraform, CloudFormation e Git.</p></article>
+        <article class="skill-card"><i class="bi bi-code-slash"></i><h3>Programação</h3><p>Python, Java, JavaScript, TypeScript, C, C++, PHP, Kotlin, COBOL, HTML e CSS.</p></article>
+        <article class="skill-card"><i class="bi bi-database"></i><h3>Dados</h3><p>SQL, MySQL, PostgreSQL, MongoDB, DynamoDB, Redshift, RDS, Pandas, NumPy e Power BI.</p></article>
+        <article class="skill-card"><i class="bi bi-cpu"></i><h3>IA & Machine Learning</h3><p>IA generativa, engenharia de prompt, visão computacional, NLP, TensorFlow, PyTorch, Keras e OpenCV.</p></article>
+        <article class="skill-card"><i class="bi bi-window"></i><h3>Desenvolvimento</h3><p>React, Angular, Node.js, Django, Flask, Bootstrap e desenvolvimento de aplicações web.</p></article>
+        <article class="skill-card"><i class="bi bi-kanban"></i><h3>Processos & Ferramentas</h3><p>Linux, Windows Server, Jira, UML, Scrum, Kanban, Figma e fundamentos de LGPD.</p></article>
+      </div>
+    </section>
+
+    <section id="cursos" class="section section--alt">
+      <div class="section-heading">
+        <p class="eyebrow">DESENVOLVIMENTO CONTÍNUO</p>
+        <h2>Cursos e estudos</h2>
+      </div>
+      <p class="section-intro">Formações complementares e trilhas de aprendizado em tecnologia. Certificações profissionais são identificadas separadamente na seção de formação.</p>
+      <div class="course-tags">
+        <span>Oracle Cloud Foundations</span><span>AWS Fundamentals</span><span>Google Cloud Foundations</span><span>Cisco Cybersecurity</span><span>Java Foundations</span><span>Redes de Computadores</span><span>Git & Figma</span><span>UI/UX</span><span>UML</span><span>Power BI</span><span>SQL</span><span>Microsoft 365</span>
+      </div>
+    </section>
+
+    <section id="contato" class="contact-section">
+      <p class="eyebrow">VAMOS CONVERSAR</p>
+      <h2>Contato</h2>
+      <p>Estou aberto a conexões profissionais, oportunidades e troca de conhecimentos em tecnologia.</p>
+      <div class="contact-actions">
+        <a class="button button--primary" href="mailto:maxhumberto@gmail.com"><i class="bi bi-envelope"></i> Enviar e-mail</a>
+        <a class="button button--secondary" href="https://www.linkedin.com/in/humbertosilvalucas/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a>
+        <a class="button button--secondary" href="https://github.com/maxhumberto" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i> GitHub</a>
+      </div>
+      <div class="other-links"><a href="https://www.dio.me/users/maxhumberto" target="_blank" rel="noopener noreferrer">DIO</a><a href="https://www.udemy.com/user/humberto-da-silva-lucas" target="_blank" rel="noopener noreferrer">Udemy</a></div>
+    </section>
   </main>
 
-  <!-- SOBRE MIM -->
-  <section id="sobre" class="about">
-    <div class="sobre-mim">
-    <video class="avatar-video" autoplay playsinline controls>    
-    <source src="assets/images/fren.mp4" type="video/mp4">
-    </video>
-    <h2 class="blink">Sobre mim</h2>
-    <p>Sou apaixonado por tecnologia, inovação e criação de soluções criativas. Tenho experiência em <b>Ciência da Computação</b>, pós-graduação em <b>Cloud Computing, IA e Análise de Dados</b> e mais de 10 anos de treino em academia, sempre buscando disciplina e evolução. Além disso, amo cozinhar, criar conteúdos digitais e explorar novas tecnologias.</p>
-    </div>
-    <div class="about__extra">
-    </div>
-    <section id="formacao" class="formacao">
-    <h3>Formação</h3>
-    <ul>
-        <li class="Universidade">
-  <a href="https://landing.usjt.br//" target="_blank" title="Site da Universidade São Judas Tadeu">
-    <img src="assets/images/sao judas.jpg" alt="Ícone Universidade São Judas" style="width:20px; height:20px; vertical-align:middle; margin-right:5px;">
-    Universidade São Judas Tadeu
-  </a></li>
-        <li class="tipoFormacao">Graduação| bacharelado, Ciência da Computação fev de 2019 - dez de 2023</li>
-        <li class="competências "> Competências: Linguagens de programação · Trabalho em equipe · Sistemas Computacionais E Segurança · Ambientes Computacionais E Conectividade · Modelos Métodos E Técnicas Da Engenharia De Software · Gestão e Qualidade De Software · Modelagem De Software · Programador De Soluções Computacionais · Usabilidade · Desenvolvimento web · Mobile E Jogos · Sistemas Distribuídos E Mobile · Vida & Carreira · ANALISE DE DADOS E BIG DATA · INTELIGÊNCIA ARTIFICIAL · Computação gráfica e realidade virtual · Estruturas matemáticas · Estruturas de dados e analise de algoritmos · Design de interface do usuário · Inglês instrumental e pensamento digital · Teoria da computação e compiladoresCompetências: Linguagens de programação · Trabalho em equipe · Sistemas </li>
-    </ul>
-    <ul>
-        <a href="https://landing.usjt.br//" target="_blank" title="Site da Universidade São Judas Tadeu">
-    <img src="assets/images/sao judas.jpg" alt="Ícone Universidade São Judas" style="width:20px; height:20px; vertical-align:middle; margin-right:5px;">
-    Universidade São Judas Tadeu
-    </a></li>
-        <li class="tipoFormacao">Pós-graduação Lato Sensu - Especialização, Inteligência Artificial e Ciência de Dados. abr de 2024 - jun de 2025</li>
-        <li class="competências ">Competências: Big data analytics · Engenharia, preparação e visualização de dados · Experiência do usuário e IA · Gestão do conhecimento e inteligência competitiva · Metodologia para gestão de projetos · Processamento de dados massivos e modelos de aprendizado · Processamento de linguagem natural (PLN)Competências: Big data analytics · Engenharia, preparação e visualização de dados · Experiência do usuário e IA · Gestão do conhecimento e inteligência competitiva · Metodologia para gestão de projetos · Processamento de dados massivos e modelos de aprendizado · Processamento de linguagem natural (PLN)</li>
-    </ul>  
-    <ul>
-        <a href="https://landing.usjt.br//" target="_blank" title="Site da Universidade São Judas Tadeu">
-    <img src="assets/images/sao judas.jpg" alt="Ícone Universidade São Judas" style="width:20px; height:20px; vertical-align:middle; margin-right:5px;">
-    Universidade São Judas Tadeu
-    </a></li>
-        <li class="tipoFormacao">Pós-graduação Lato Sensu - Especialização, Cloud computing corporativo: uma abordagem multiplayer abr de 2024 - jun de 2025</li>
-        <li class="competências "> Competências: ELASTICIDADE, ESCALABILIDADE E AUTOMAÇÃO DE SERVIÇOS NA NUVEM · CENÁRIOS DE DEVOPS · SEGURANÇA DA INFORMAÇÃO PARA CLOUD E EDGE COMPUTING · INFRAESTRUTURA PARA CLOUD COMPUTING E BIG DATA · ABORDAGENS EM CLOUD COMPUTING PARA ORACLE · ABORDAGENS EM CLOUD COMPUTING PARA AWS · ABORDAGENS EM CLOUD COMPUTING PARA GOOGLE GCPCompetências: ELASTICIDADE, ESCALABILIDADE E AUTOMAÇÃO DE SERVIÇOS NA NUVEM · CENÁRIOS DE DEVOPS · SEGURANÇA DA INFORMAÇÃO PARA CLOUD E EDGE COMPUTING · INFRAESTRUTURA PARA CLOUD COMPUTING E BIG DATA · ABORDAGENS EM CLOUD COMPUTING PARA ORACLE · ABORDAGENS EM CLOUD COMPUTING PARA AWS · ABORDAGENS EM CLOUD COMPUTING PARA GOOGLE GCP</li>
-    </ul>
-    </section>  
-    <h3>Experiência:</h3>
-    <section id="experiencia" class="experiencia">
-    
-    <ul>
-  <li class="Empresa">Aula Particular de Informática · Autônomo</li>
-  <li class="cargo">Instrutor</li>
-  <li class="atividade">
-    Aulas de Microsoft Office e Power BI (básico e criação de dashboards interativos). 
-    Desenvolvimento de aulas personalizadas e individuais.
-  </li>
-  
-  <li class="Empresa">Terra Mar Decorações</li>
-  <li class="cargo">Auxiliar Administrativo Autônomo (2014 – 2018)</li>
-  <li class="atividade">
-    Controle de estoque, faturamento e atendimento ao cliente.  
-    Criação de scripts em Excel para automatizar tarefas e implantação de sistema de ponto eletrônico.  
-  </li>
-
-  <li class="Empresa">Itaú Unibanco S/A</li>
-  <li class="cargo">Analista Administrativo Jr. (2006 – 2013)</li>
-  <li class="atividade">
-    Atuação em processos de conta corrente, cartões, fraude e veículos.  
-    Elaboração de cartas CIP, laudos de audiência Procon e judiciais.  
-    Contratação de escritórios e gestão de sentenças judiciais.  
-    <strong>Destaques:</strong>  
-    Participação em projetos de inovação e automação de processos.  
-    Criação de ideias para robôs e sistemas que melhoraram a eficiência operacional.  
-    Suporte extra aos departamentos (jurídico, ouvidoria e atendimento).  
-    Muitas vezes realizei suporte técnico de PCs em prédios do banco devido à falta de assistência especializada.  
-  </li>
-
-  <li class="Empresa">Orbitall</li>
-  <li class="cargo">Técnico em Suporte Jurídico (2004 – 2006)</li>
-  <li class="atividade">
-    Triagem e análise de reclamações (Procon e judicial).  
-    Abertura e acompanhamento de processos, ajustes de contas e cancelamento de cartões.  
-    Emissão de respostas CIP e participação em audiências no Procon.  
-  </li>
-</ul>
-</section>
-      <a href="assets/curriculo20254.pdf" target="_blank" class="btn btn--primary"><i class="bi bi-file-earmark-person"></i> Ver Currículo</a>
-    </div>
-  </section>
-
-  <!-- PROJETOS -->
-  <section id="projetos" class="projects">
-  <h2>🚀 Projetos em Destaque</h2>
-  <div class="projects__grid">
-    <!-- Projeto Python Book - IA -->
-    <div class="card">
-      <a href="https://www.youtube.com/watch?v=eM4dbQFBuko" target="_blank">
-        <img src="./Captura de tela 2025-09-04 214058.png" alt="Python Book - IA">
-        <h3>Python Book - IA</h3>
-        <p>Ferramenta de Inteligência Artificial desenvolvida em Python.</p>
-      </a>
-    </div>
-
-    <!-- Podcast IA -->
-    <div class="card">
-      <a href="https://www.youtube.com/watch?v=2dIvs0OQjyM" target="_blank">
-        <img src="./2.png" alt="Podcast IA">
-        <h3>Podcast com IA</h3>
-        <p>Podcast gerado por inteligência artificial.</p>
-      </a>
-    </div>
-
-    <!-- IA de Pele -->
-    <div class="card">
-      <a href="https://www.youtube.com/watch?v=4CgRci3Vx-Q" target="_blank">
-        <img src="./3.png" alt="IA de Pele">
-        <h3>IA de Análise de Pele</h3>
-        <p>Modelo em Python para identificar tipos de pele e recomendar cuidados.</p>
-      </a>
-    </div>
-  </div>
-
-  <div class="projects__extra">
-    <h3>📂 Outros Projetos</h3>
-    <ul>
-      <li><a href="https://github.com/maxhumberto/maquinarefri" target="_blank">Máquina de Refrigerante (Python)</a></li>
-      <li><a href="https://www.youtube.com/watch?v=myiM3UMsl9I" target="_blank">Projeto Doação (Figma)</a></li>
-      <li><a href="https://www.youtube.com/watch?v=UPT3s7q7tFk" target="_blank">LGPD – Apresentação</a></li>
-      <li><a href="https://github.com/maxhumberto/painelvoo" target="_blank">Painel de Voo (Java)</a></li>
-      <li><a href="https://maxhumberto.github.io/projeto_homemAranha/" target="_blank">Projeto Homem Aranha (JS, HTML, CSS)</a></li>
-      <li><a href="https://maxhumberto.github.io/-mundo-invertido/" target="_blank">Mundo Invertido (JS, HTML, CSS)</a></li>
-      <li><a href="https://maxhumberto.github.io/projetoYugioh/" target="_blank">Jogo Yu-Gi-Oh (JS, HTML, CSS)</a></li>
-      <li><a href="https://maxhumberto.github.io/detona/" target="_blank">Jogo Detona Ralph (JS, HTML, CSS)</a></li>
-      <li><a href="https://maxhumberto.github.io/jogoMemoria/" target="_blank">Jogo da Memória (JS, HTML, CSS)</a></li>
-      <li><a href="https://maxhumberto.github.io/projetoPianoVirutal/" target="_blank">Piano Virtual (JS, HTML, CSS)</a></li>
-      <li><a href="https://github.com/maxhumberto/CopilotoMicrosoftCopilotStudio" target="_blank">Bot Copilot – Perguntas de Viagem</a></li>
-      <li><a href="https://github.com/maxhumberto/package-template" target="_blank">Package Template – Processamento de Imagens</a></li>
-      <li><a href="https://github.com/maxhumberto/revisdioUdemyProjetos/blob/main/desafioDioSistemaBancario.py" target="_blank">Sistema Bancário (Python)</a></li>
-      <li><a href="https://github.com/maxhumberto/sagemakecavan" target="_blank">Sagemaker Canvas – Análise de Dados</a></li>
-      <li><a href="https://github.com/maxhumberto/azurelanguage" target="_blank">Laboratório de Análise de Fala e Linguagem (Azure)</a></li>
-      <li><a href="https://github.com/maxhumberto/cvisionIA" target="_blank">IA de Reconhecimento Facial (Azure ML)</a></li>
-      <li><a href="https://github.com/maxhumberto/indentificarbandeira" target="_blank">Identificador de Bandeira de Cartão (Python + Copilot)</a></li>
-      <li><a href="https://github.com/maxhumberto/simulacao_Phishing" target="_blank">Simulação de Phishing (Kali Linux)</a></li>
-      <li><a> Outros consultar linkedin, Dio e Github</a></li>
-    </ul>
-  </div>
-</section>
-
-  <!-- CURSOS -->
-  <section id="cursos" class="courses">
-    <h2>Cursos & Certificações</h2>
-    <ul>
-    <div class="courses__grid">
-    <div class="course-card">Oracle Cloud Foundations</div>
-    <div class="course-card">AWS Fundamentals</div>
-    <div class="course-card">Google Cloud Foundations</div>
-    <div class="course-card">Cisco Cybersecurity</div>
-    <div class="course-card">Java Foundations</div>
-    <div class="course-card">Redes de Computadores Hardware & Suporte</div>
-    <div class="course-card">Git, Figma, UI/UX</div>
-    <div class="course-card">UML</div>
-    <div class="course-card">Power BI, SQL, Microsoft OFFICE E 365</div>
-  </div>
-  
-  </ul>
-  </section>
-
-  <section id="skills" class="skills">
-  <h2 class="skills-title">
-   
-    Skills
-  </h2>
-  <ul class="skills__list">
-    <li><strong>Linguagens:</strong> Python, Java, JavaScript, TypeScript, C, C++, PHP, HTML/CSS, Bash, Kotlin, COBOL</li>
-    <li><strong>Frameworks & Libs:</strong> Flask, Django, Node.js, React, Angular, Bootstrap, Unity, Keras, TensorFlow, PyTorch, NumPy, Pandas, OpenCV</li>
-    <li><strong>Cloud & DevOps:</strong> AWS, Azure (AZ-900, AZ-104, AZ-204, AI-900, AI-102, DP-100), GCP, Oracle Cloud, Docker, Heroku, Terraform, CloudFormation, Git</li>
-    <li><strong>Bancos de Dados:</strong> MySQL, PostgreSQL, MongoDB, DynamoDB, Redshift, RDS</li>
-    <li><strong>Outros:</strong> Power BI, Apache Beam, Linux, Windows Server, JIRA, IoT, UML, LGPD, Scrum, Kanban</li>
-    <li><strong>IA & Dados:</strong> Engenharia de Prompt, Visão Computacional, NLP, IA Generativa, ML Ops, Sagemaker Canvas, Azure OpenAI</li>
-  </ul>
-</section>
-  <!-- CONTATO -->
-  <section id="contato" class="contact">
-    <h2>Contato</h2>
-     <p class="scroll-text">📩 Entre em contato comigo através do e-mail ou redes sociais.</p>
-    <a href="mailto:maxhumberto@gmail.com" class="btn btn--primary"><i class="bi bi-envelope"></i> Enviar Email</a>
-    <div class="social">
-      <a href="https://github.com/maxhumberto" target="_blank"><i class="bi bi-github"></i></a>
-      <a href="https://www.linkedin.com/in/humbertosilvalucas/" target="_blank"><i class="bi bi-linkedin"></i></a>
-      <a href="https://www.dio.me/users/maxhumberto" target="_blank">DIO</a>
-    <a href="https://udemy.com/user/humberto-da-silva-lucas" target="_blank">Udemy</a>
-  </div>
-  </section>
-
-  <footer>
-    <p>📂 Para o Portfólio (online/visual) | Desenvolvido por <strong>Humberto da Silva Lucas</strong></p>
-  
-  </footer>
-
+  <footer><p>© <span id="year">2026</span> Humberto da Silva Lucas · Desenvolvido com HTML, CSS e JavaScript.</p></footer>
   <script src="assets/js/scripts.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
